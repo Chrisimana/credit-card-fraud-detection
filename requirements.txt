@@ -1,0 +1,9 @@
+# Dependensi aplikasi demo (Streamlit). Versi disematkan sesuai lingkungan pelatihan karena
+# berkas model (.joblib) harus dimuat dengan versi scikit-learn dan XGBoost yang sama.
+# xgboost-cpu dipakai (bukan xgboost) agar instalasi ringan di server gratis.
+streamlit>=1.50
+pandas==2.2.3
+numpy==2.2.3
+scikit-learn==1.8.0
+xgboost-cpu==3.4.1
+joblib==1.4.2
