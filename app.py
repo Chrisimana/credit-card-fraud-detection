@@ -13,7 +13,7 @@ import xgboost as xgb
 
 from features import FEATURES, RAW_COLS, add_features
 
-st.set_page_config(page_title='Fraud Detector', page_icon='🛡️', layout='wide')
+st.set_page_config(page_title='Fraud Detector', layout='wide')
 
 
 @st.cache_resource
@@ -74,7 +74,7 @@ with st.sidebar:
                'pemeringkatan, bukan probabilitas yang terkalibrasi.')
 
 # ----------------------------------------------------------------------------- header
-st.title('🛡️ Fraud Detector')
+st.title('Fraud Detector')
 st.write('Model memberi **skor risiko penipuan** untuk transaksi kartu kredit dan memutuskan apakah transaksi '
          'perlu diperingatkan untuk ditinjau. Coba satu transaksi contoh, atau nilai banyak transaksi sekaligus.')
 
