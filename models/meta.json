@@ -14,7 +14,7 @@
     "n_fraud_test": 74
   },
   "latency": {
-    "p50_ms": 3.58,
+    "p50_ms": 4.7,
     "p95_ms": 5.35,
     "p99_ms": 7.39,
     "batch_tx_per_detik": 201151.06

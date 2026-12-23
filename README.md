@@ -2,7 +2,7 @@
 
 Model machine learning yang mendeteksi transaksi kartu kredit **penipuan** di antara transaksi yang sangat didominasi transaksi sah, lengkap dengan evaluasi berbasis waktu, kebijakan peringatan yang mempertimbangkan biaya, pengukuran kecepatan, dan demo interaktif.
 
-> **Demo live:** https://LINK-APP-ANDA.streamlit.app
+> **Demo live:** https://credit-card-fraud-detection-jnsmjifdjye7aeytqzqzdi.streamlit.app/
 
 ---
 
@@ -109,7 +109,7 @@ Aplikasi Streamlit menyediakan dua mode: **satu transaksi** (pilih contoh transa
 ## Cara menjalankan
 
 ```bash
-git clone https://github.com/USERNAME/REPO.git
+git clone https://github.com/Chrisimana/credit-card-fraud-detection.git
 cd REPO
 python -m venv .venv
 .venv\Scripts\activate            # Windows (Mac/Linux: source .venv/bin/activate)
