@@ -139,3 +139,7 @@ Fitur perilaku per kartu (frekuensi dan jarak antar-transaksi), pelatihan ulang 
 ## Kredit
 
 Dataset: *Credit Card Fraud Detection* (Worldline dan Machine Learning Group, ULB, Kaggle). Library: scikit-learn, XGBoost, LightGBM, imbalanced-learn, Optuna, SHAP, Streamlit.
+
+## Lisensi
+
+Kode pada repositori ini berlisensi [MIT](LICENSE.md). Model dilatih sendiri dalam proyek ini, tetapi pemakaiannya tetap mengikuti ketentuan sumber data yang digunakan.
